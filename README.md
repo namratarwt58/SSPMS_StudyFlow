@@ -109,3 +109,10 @@ Day 2:
 ## Current status
 -Built Progress and Added Analysis
 
+
+## Day 12-14: 
+Planning mode
+Decided What To Keep and What Not To.
+
+
+
